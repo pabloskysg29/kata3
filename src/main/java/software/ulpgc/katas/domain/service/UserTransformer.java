@@ -13,7 +13,7 @@ public class UserTransformer {
         List<String> names = new ArrayList<>();
 
         for (User user : users) {
-            if (user.age() >= 0) {
+            if (user.age() >= 18) {
                 names.add(user.name());
             }
         }
