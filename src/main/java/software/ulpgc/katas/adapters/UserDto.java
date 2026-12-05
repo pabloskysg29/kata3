@@ -9,7 +9,7 @@ public class UserDto {
 
     public static class Name {
         public String first;
-        private String last;
+        public String last;
     }
 
     public static class Dob {
